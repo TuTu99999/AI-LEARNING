@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginStart="20dp"
+    android:layout_marginTop="10dp"
+    android:layout_marginEnd="20dp"
+    android:layout_marginBottom="10dp"
+    app:cardCornerRadius="20dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <com.google.android.material.chip.ChipGroup
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            app:chipSpacingHorizontal="8dp" app:chipSpacingVertical="8dp">
+            <TextView android:id="@+id/tvTaskLabel"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:background="@drawable/bg_detail_badge"
+                android:paddingHorizontal="12dp" android:paddingVertical="9dp"
+                android:gravity="center" android:textColor="#285BEA"
+                android:textSize="13sp" android:textStyle="bold" tools:text="TASK 1" />
+            <TextView android:id="@+id/tvAiScore"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:background="@drawable/bg_detail_band"
+                android:paddingHorizontal="12dp" android:paddingVertical="9dp"
+                android:gravity="center" android:textColor="#087E75"
+                android:textSize="13sp" android:textStyle="bold" tools:text="AI Band 5.5" />
+        </com.google.android.material.chip.ChipGroup>
+
+        <TextView
+            android:id="@+id/tvQuestion"
+                style="@style/HistoryDetailBody"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:fontFamily="sans-serif"
+            android:textColor="@color/black"
+            android:textSize="16sp"
+            tools:text="Writing Task 1: Renewable Electricity Generation" />
+
+        <TextView
+            style="@style/WritingHistorySectionLabel"
+            android:text="@string/txt_your_answer" />
+
+        <TextView
+            android:id="@+id/tvAnswer"
+            style="@style/WritingHistorySectionBody" />
+
+        <TextView
+            style="@style/WritingHistorySectionLabel"
+            android:text="@string/txt_criteria_scores" />
+
+        <TextView
+            android:id="@+id/tvCriteria"
+            style="@style/WritingHistorySectionBody" />
+
+        <TextView
+            style="@style/WritingHistorySectionLabel"
+            android:text="@string/txt_feedback" />
+
+        <TextView
+            android:id="@+id/tvDetailedFeedback"
+            style="@style/WritingHistorySectionBody" />
+
+        <TextView
+            style="@style/WritingHistorySectionLabel"
+            android:text="@string/txt_examiner_feedback" />
+
+        <TextView
+            android:id="@+id/tvExaminerFeedback"
+            style="@style/WritingHistorySectionBody" />
+    </LinearLayout>
+</androidx.cardview.widget.CardView>

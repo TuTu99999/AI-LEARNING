@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="wrap_content">
+    <TextView android:id="@+id/notebookItemTitle" android:layout_width="0dp" android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:textSize="18sp" android:textStyle="bold" android:textColor="#111B30" android:maxLines="2" android:ellipsize="end"
+        app:layout_constraintStart_toStartOf="parent" app:layout_constraintEnd_toStartOf="@id/notebookItemMore"
+        app:layout_constraintTop_toTopOf="parent" />
+    <androidx.appcompat.widget.AppCompatImageButton android:id="@+id/notebookItemMore"
+        android:layout_width="48dp" android:layout_height="48dp" android:padding="12dp"
+        android:paddingTop="4dp" android:paddingBottom="20dp"
+        android:background="?attr/selectableItemBackgroundBorderless" android:elevation="0dp" android:stateListAnimator="@null"
+        app:srcCompat="@drawable/ic_notebook_more" app:tint="#68778E"
+        app:layout_constraintTop_toTopOf="parent" app:layout_constraintEnd_toEndOf="parent" />
+    <TextView android:id="@+id/notebookItemPreview" android:layout_width="0dp" android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:textSize="14sp" android:textColor="#465063" android:lineSpacingExtra="3dp" android:maxLines="2" android:ellipsize="end"
+        app:layout_constraintStart_toStartOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toBottomOf="@id/notebookItemTitle" />
+    <TextView android:id="@+id/notebookItemDate" android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:textColor="#687181" android:textSize="12sp" />
+    <TextView android:id="@+id/notebookItemStatus" android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:textSize="12sp" android:paddingHorizontal="8dp" android:paddingVertical="4dp" />
+    <com.google.android.material.button.MaterialButton android:id="@+id/saveNotebookItem"
+        style="@style/Widget.MaterialComponents.Button.TextButton" android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:minHeight="48dp" android:minWidth="0dp" android:maxWidth="180dp" android:paddingHorizontal="2dp"
+        android:insetTop="0dp" android:insetBottom="0dp" android:text="Lưu lên tài khoản" android:textAllCaps="false"
+        android:textSize="12sp" android:letterSpacing="0" android:textColor="#2861EF" android:maxLines="2"
+        app:icon="@drawable/ic_notebook_cloud_up" app:iconTint="#2861EF" app:iconSize="18dp" app:iconPadding="5dp"
+        app:elevation="0dp" android:stateListAnimator="@null" />
+    <androidx.constraintlayout.helper.widget.Flow android:layout_width="0dp" android:layout_height="wrap_content"
+        android:layout_marginTop="8dp" app:layout_constraintStart_toStartOf="parent" app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/notebookItemPreview" app:layout_constraintBottom_toBottomOf="parent"
+        app:constraint_referenced_ids="notebookItemDate,notebookItemStatus,saveNotebookItem" app:flow_wrapMode="chain"
+        app:flow_horizontalStyle="spread_inside" app:flow_horizontalBias="0" app:flow_verticalAlign="center"
+        app:flow_horizontalGap="8dp" app:flow_verticalGap="4dp" />
+</androidx.constraintlayout.widget.ConstraintLayout>

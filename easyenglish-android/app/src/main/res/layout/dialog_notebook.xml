@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:background="#FCFDFF" android:padding="20dp" android:theme="@style/NotebookTypography">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="56dp" android:gravity="center_vertical">
+        <ImageView android:layout_width="44dp" android:layout_height="44dp" android:padding="8dp" android:src="@drawable/ic_notebook_cover"
+            android:background="@drawable/bg_story_badge" android:backgroundTint="#E6EDFF" app:tint="#2861EF" android:importantForAccessibility="no" />
+        <LinearLayout android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:layout_marginHorizontal="12dp" android:orientation="vertical">
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Sổ tay" android:textSize="26sp" android:textStyle="bold" android:textColor="#111B30" />
+        </LinearLayout>
+        <com.google.android.material.button.MaterialButton android:id="@+id/closeNotebook" style="@style/ConversationIconButton"
+            app:icon="@drawable/ic_conversation_close" app:backgroundTint="@android:color/transparent" app:elevation="0dp" android:stateListAnimator="@null" android:contentDescription="Đóng sổ tay" />
+    </LinearLayout>
+    <EditText android:id="@+id/searchNotebook" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="48dp"
+        android:layout_marginTop="16dp" android:background="@drawable/bg_notebook_tab_outline" android:hint="Tìm trong sổ tay" android:inputType="text" android:singleLine="true"
+        android:textSize="15sp" android:textColor="#1D293D" android:textColorHint="#68778E" android:imeOptions="actionSearch"
+        android:drawableStart="@drawable/ic_notebook_search" android:drawablePadding="10dp" android:paddingHorizontal="14dp" android:paddingVertical="12dp" android:contentDescription="Tìm trong sổ tay" />
+    <FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20dp" android:padding="1dp" android:background="@drawable/bg_notebook_tab_outline">
+    <com.google.android.material.tabs.TabLayout android:id="@+id/notebookTabs" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="48dp"
+        android:background="@android:color/transparent" app:tabTextAppearance="@style/NotebookTabText"
+        app:tabIndicator="@drawable/bg_notebook_tab_active" app:tabIndicatorColor="#2861EF" app:tabIndicatorGravity="stretch" app:tabIndicatorFullWidth="true"
+        app:tabSelectedTextColor="#FFFFFF" app:tabTextColor="#516178" app:tabMode="fixed" app:tabMinWidth="0dp" app:tabPaddingStart="6dp" app:tabPaddingEnd="6dp" />
+    </FrameLayout>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20dp" android:gravity="center_vertical">
+        <com.google.android.material.button.MaterialButton android:id="@+id/addNotebookNote" android:layout_width="0dp" android:layout_weight="1"
+            android:layout_height="wrap_content" android:minHeight="48dp" android:text="+ Ghi chú mới" android:textAllCaps="false" android:textSize="15sp" android:maxLines="2" android:textStyle="bold"
+            android:paddingHorizontal="10dp" android:letterSpacing="0" app:backgroundTint="#2861EF" app:cornerRadius="10dp" app:elevation="0dp" android:stateListAnimator="@null" android:insetTop="0dp" android:insetBottom="0dp" />
+        <com.google.android.material.button.MaterialButton android:id="@+id/downloadNotebook" style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+            android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:minHeight="48dp" android:layout_marginStart="10dp" android:paddingHorizontal="8dp"
+            android:text="Tải từ tài khoản" android:textAllCaps="false" android:textSize="14sp" android:textStyle="bold" android:letterSpacing="0" android:maxLines="2" android:textColor="#2861EF" android:contentDescription="Tải dữ liệu đã lưu từ tài khoản"
+            app:icon="@drawable/ic_notebook_cloud_down" app:iconSize="18dp" app:iconTint="#2861EF" app:iconGravity="textStart" app:iconPadding="6dp" android:gravity="center" app:strokeColor="#93B0FA" app:backgroundTint="#FFFFFF" app:cornerRadius="10dp" android:insetTop="0dp" android:insetBottom="0dp" />
+    </LinearLayout>
+    <TextView android:id="@+id/notebookMessage" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingTop="18dp" android:paddingBottom="10dp"
+        android:textSize="14sp" android:textColor="#516178" android:accessibilityLiveRegion="polite" />
+    <androidx.recyclerview.widget.RecyclerView android:id="@+id/notebookItems" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"
+        android:clipToPadding="false" android:paddingBottom="20dp" />
+</LinearLayout>

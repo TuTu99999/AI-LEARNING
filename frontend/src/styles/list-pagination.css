@@ -1,0 +1,11 @@
+.eng-list-pagination { display:flex; align-items:center; flex-wrap:wrap; gap:16px; margin:22px 0 8px; padding:16px 0; border-top:1px solid #e5ebf4; color:#71819a; font-size:13px; }
+.eng-page-summary { margin-right:auto; font-variant-numeric:tabular-nums; }
+.eng-list-pagination label { display:flex; align-items:center; gap:9px; margin:0; font-size:12px; font-weight:500; }
+.eng-list-pagination select { width:64px; border:1px solid #dfe6f1; border-radius:9px; padding:8px; background:#fff; color:#263b58; }
+.eng-page-buttons { display:flex; align-items:center; gap:5px; }
+.eng-page-buttons button { display:grid; place-items:center; min-width:35px; height:35px; border:1px solid #e1e8f2; border-radius:10px; background:#fff; color:#526583; font-size:13px; font-weight:600; }
+.eng-page-buttons button[aria-current=page] { background:#2b5fed; border-color:#2b5fed; color:#fff; }
+.eng-page-buttons button:hover:not(:disabled):not([aria-current]) { background:#edf3ff; color:#2458e3; }
+.eng-page-buttons button:disabled { opacity:.4; cursor:default; }
+.eng-list-pagination :focus-visible { outline:3px solid #b4c8ff; outline-offset:2px; }
+@media(max-width:575px) { .eng-list-pagination { gap:12px; } .eng-page-buttons { width:100%; justify-content:center; } }

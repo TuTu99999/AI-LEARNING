@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="#F6F8FC" android:fillViewport="true">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:paddingHorizontal="18dp" android:paddingTop="16dp" android:paddingBottom="88dp">
+
+        <com.google.android.material.card.MaterialCardView android:id="@+id/btnConversation"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:clickable="true" android:focusable="true" android:foreground="?attr/selectableItemBackground"
+            app:cardCornerRadius="24dp" app:cardElevation="0dp" app:cardBackgroundColor="#E9EFFF" app:strokeWidth="0dp">
+            <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:minHeight="174dp" android:padding="18dp">
+                <com.danghung.elearning.conversation.ConversationAvatar android:id="@+id/learnRobot"
+                    android:layout_width="118dp" android:layout_height="140dp" android:scaleX="1.25" android:scaleY="1.25" android:importantForAccessibility="no"
+                    app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" app:layout_constraintBottom_toBottomOf="parent" />
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+                    android:orientation="vertical" android:layout_marginEnd="4dp"
+                    app:layout_constraintStart_toStartOf="parent" app:layout_constraintEnd_toStartOf="@id/learnRobot"
+                    app:layout_constraintTop_toTopOf="parent" app:layout_constraintBottom_toBottomOf="parent">
+                    <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:text="Luyện giao tiếp AI" android:textSize="21sp" android:textStyle="bold" android:textColor="#1D2E47" />
+                    <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:text="Nói, sửa và luyện lại" android:textSize="13sp" android:textColor="#73829B" android:layout_marginTop="8dp" />
+                    <com.google.android.material.button.MaterialButton android:id="@+id/btnStartConversation"
+                        android:layout_width="wrap_content" android:layout_height="wrap_content" android:minHeight="46dp"
+                        android:layout_marginTop="16dp" android:insetTop="0dp" android:insetBottom="0dp"
+                        android:paddingHorizontal="15dp" android:text="Bắt đầu nói" android:textSize="13sp"
+                        android:textAllCaps="false" android:textColor="#FFFFFF" app:backgroundTint="#2C61EF"
+                        app:cornerRadius="15dp" app:icon="@drawable/ic_conversation_arrow" app:iconTint="#FFFFFF"
+                        app:iconGravity="textEnd" app:iconSize="18dp" app:iconPadding="8dp" />
+                </LinearLayout>
+            </androidx.constraintlayout.widget.ConstraintLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <com.google.android.material.card.MaterialCardView android:id="@+id/btnSpacedReview"
+            android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="14dp"
+            android:clickable="true" android:focusable="true" android:foreground="?attr/selectableItemBackground"
+            app:cardCornerRadius="21dp" app:cardElevation="0dp" app:cardBackgroundColor="#FFFFFF" app:strokeColor="#E1E8F3" app:strokeWidth="1dp">
+            <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:minHeight="118dp" android:padding="16dp">
+                <ImageView android:id="@+id/reviewBook" android:layout_width="44dp" android:layout_height="44dp"
+                    android:src="@drawable/ic_learning_book" android:padding="10dp" android:background="@drawable/bg_story_badge"
+                    android:backgroundTint="#E2F6F2" app:tint="#0D998D" android:importantForAccessibility="no"
+                    app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+                <TextView android:id="@+id/reviewTitle" android:layout_width="0dp" android:layout_height="wrap_content"
+                    android:layout_marginStart="11dp" android:layout_marginEnd="8dp" android:text="Ôn từ vựng"
+                    android:textSize="18sp" android:textStyle="bold" android:textColor="#1D2E47"
+                    app:layout_constraintStart_toEndOf="@id/reviewBook" app:layout_constraintEnd_toStartOf="@id/tvReviewDue" app:layout_constraintTop_toTopOf="parent" />
+                <TextView android:id="@+id/tvReviewTotal" android:layout_width="0dp" android:layout_height="wrap_content"
+                    android:text="Từ đã lưu" android:textSize="12sp" android:textColor="#8290A5" android:layout_marginTop="6dp"
+                    app:layout_constraintStart_toStartOf="@id/reviewTitle" app:layout_constraintEnd_toEndOf="@id/reviewTitle"
+                    app:layout_constraintTop_toBottomOf="@id/reviewTitle" />
+                <TextView android:id="@+id/tvReviewDue" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:maxWidth="108dp" android:text="Đang tải…" android:textSize="11sp" android:textColor="#A46A12"
+                    android:background="@drawable/bg_learn_due" android:paddingHorizontal="9dp" android:paddingVertical="6dp"
+                    app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" />
+                <com.google.android.material.button.MaterialButton android:id="@+id/btnReviewNow"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content" android:minHeight="44dp"
+                    android:layout_marginTop="10dp" android:insetTop="0dp" android:insetBottom="0dp"
+                    android:text="Ôn ngay" android:textAllCaps="false" android:textSize="13sp" android:textColor="#FFFFFF"
+                    app:backgroundTint="#2C61EF" app:cornerRadius="14dp"
+                    app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toBottomOf="@id/tvReviewTotal" app:layout_constraintBottom_toBottomOf="parent" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <com.google.android.material.card.MaterialCardView android:id="@+id/btnDictation"
+            android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp"
+            android:clickable="true" android:focusable="true" android:foreground="?attr/selectableItemBackground"
+            app:cardCornerRadius="19dp" app:cardElevation="0dp" app:cardBackgroundColor="#EFF5FF" app:strokeColor="#AFC8FF" app:strokeWidth="1dp">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="66dp"
+                android:gravity="center_vertical" android:paddingHorizontal="13dp" android:paddingVertical="11dp">
+                <ImageView android:layout_width="42dp" android:layout_height="42dp" android:src="@drawable/ic_dictation_headphones"
+                    android:padding="10dp" android:background="@drawable/bg_learn_dictation_icon" app:tint="#FFFFFF" android:importantForAccessibility="no" />
+                <TextView android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content"
+                    android:layout_marginStart="11dp" android:text="Nghe chép chính tả" android:textSize="16sp" android:textStyle="bold" android:textColor="#1D2E47" />
+                <ImageView android:layout_width="28dp" android:layout_height="22dp" android:layout_marginHorizontal="6dp"
+                    android:src="@drawable/ic_learn_waveform" android:importantForAccessibility="no" />
+                <ImageView android:layout_width="30dp" android:layout_height="30dp" android:src="@drawable/ic_learn_chevron"
+                    android:padding="7dp" android:background="@drawable/bg_learn_circle" android:importantForAccessibility="no" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:gravity="center_vertical" android:layout_marginTop="20dp" android:layout_marginBottom="3dp">
+            <TextView android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content"
+                android:text="Lịch sử luyện thi" android:textSize="20sp" android:textStyle="bold" android:textColor="#1D2E47" />
+            <TextView android:id="@+id/btnAllHistory" android:layout_width="wrap_content" android:layout_height="48dp"
+                android:gravity="center" android:text="Xem tất cả" android:textSize="12sp" android:textStyle="bold" android:textColor="#2C61EF"
+                android:clickable="true" android:focusable="true" android:paddingStart="10dp" />
+        </LinearLayout>
+        <HorizontalScrollView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:scrollbars="none" android:layout_marginBottom="10dp">
+            <com.google.android.material.chip.ChipGroup android:id="@+id/historyFilters"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                app:singleSelection="true" app:selectionRequired="true" app:singleLine="true" app:chipSpacingHorizontal="7dp" />
+        </HorizontalScrollView>
+        <FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="120dp">
+            <androidx.recyclerview.widget.RecyclerView android:id="@+id/rvHistoryExams" android:layout_width="match_parent" android:layout_height="wrap_content" android:nestedScrollingEnabled="false" />
+            <TextView android:id="@+id/tvEmptyHistory" android:layout_width="match_parent" android:layout_height="wrap_content" android:padding="24dp" android:gravity="center"
+                android:text="Chưa có bài thi đã hoàn thành." android:textSize="14sp" android:textColor="#68778E" android:visibility="gone" />
+        </FrameLayout>
+        <LinearLayout android:id="@+id/vocabularyHeader" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="24dp" android:visibility="gone">
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Từ vựng theo chủ đề" android:textSize="18sp" android:textStyle="bold" android:textColor="#1D293D" />
+        </LinearLayout>
+        <FrameLayout android:id="@+id/vocabularySection" android:layout_width="match_parent" android:layout_height="280dp" android:visibility="gone">
+            <androidx.recyclerview.widget.RecyclerView android:id="@+id/rvVocabulary" android:layout_width="match_parent" android:layout_height="match_parent" android:paddingVertical="12dp" />
+            <TextView android:id="@+id/tvEmptyVocabulary" android:layout_width="match_parent" android:layout_height="match_parent" android:text="Chưa có chủ đề từ vựng." android:gravity="center" android:visibility="gone" />
+        </FrameLayout>
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

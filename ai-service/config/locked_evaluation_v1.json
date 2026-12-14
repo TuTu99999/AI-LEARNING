@@ -1,0 +1,28 @@
+{
+  "config_version": "ielts-ai-demo-2026-09-23.1",
+  "scope": "demo_only",
+  "model": "cx/gpt-5.6-luna",
+  "prompt_bundle_version": "2026-09-23.6",
+  "rubric_version": "ielts-public-2025-01",
+  "embedding_backend": "fastembed-onnx",
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "retrieval": {
+    "vector": true,
+    "bm25": true,
+    "metadata_filter": true,
+    "rrf_constant": 60,
+    "anchors": true
+  },
+  "review_thresholds": {
+    "model_confidence_below": 0.85,
+    "criterion_confidence_below": 0.65,
+    "max_criterion_spread": 2.0,
+    "max_provisional_range_distance": 1.0
+  },
+  "agent_limits": {
+    "analyzer": 1,
+    "examiner": 1,
+    "reviewer": 1
+  },
+  "pronunciation_policy": "EXPERIMENTAL_UNTIL_HUMAN_GOLD_AUDIO_GATE"
+}

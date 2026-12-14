@@ -1,0 +1,263 @@
+[
+  {
+    "id": "easy-morning",
+    "title": "Một buổi sáng mới",
+    "topic": "Đời sống",
+    "level": "EASY",
+    "description": "Câu ngắn, từ quen thuộc",
+    "sentences": [
+      {
+        "text": "I usually wake up at seven.",
+        "translation": "Tôi thường thức dậy lúc bảy giờ."
+      },
+      {
+        "text": "My sister makes breakfast for us.",
+        "translation": "Chị tôi làm bữa sáng cho chúng tôi."
+      },
+      {
+        "text": "There is some milk in the fridge.",
+        "translation": "Có một ít sữa trong tủ lạnh."
+      },
+      {
+        "text": "I walk to the bus stop every morning.",
+        "translation": "Tôi đi bộ đến trạm xe buýt mỗi sáng."
+      },
+      {
+        "text": "The bus is often busy on Mondays.",
+        "translation": "Xe buýt thường đông vào thứ Hai."
+      }
+    ]
+  },
+  {
+    "id": "easy-cafe",
+    "title": "Ở quán cà phê",
+    "topic": "Giao tiếp",
+    "level": "EASY",
+    "description": "Câu ngắn, từ quen thuộc",
+    "sentences": [
+      {
+        "text": "Can I have a cup of tea, please?",
+        "translation": "Cho tôi một tách trà được không?"
+      },
+      {
+        "text": "Would you like some milk with that?",
+        "translation": "Bạn có muốn thêm sữa không?"
+      },
+      {
+        "text": "I would like to sit by the window.",
+        "translation": "Tôi muốn ngồi cạnh cửa sổ."
+      },
+      {
+        "text": "Your drink will be ready in a minute.",
+        "translation": "Đồ uống của bạn sẽ sẵn sàng sau một phút."
+      },
+      {
+        "text": "Thank you for your help today.",
+        "translation": "Cảm ơn bạn đã giúp hôm nay."
+      }
+    ]
+  },
+  {
+    "id": "easy-library",
+    "title": "Một buổi ở thư viện",
+    "topic": "Học tập",
+    "level": "EASY",
+    "description": "Câu ngắn, từ quen thuộc",
+    "sentences": [
+      {
+        "text": "The library opens at nine in the morning.",
+        "translation": "Thư viện mở cửa lúc chín giờ sáng."
+      },
+      {
+        "text": "You can borrow three books at a time.",
+        "translation": "Bạn có thể mượn ba cuốn sách mỗi lần."
+      },
+      {
+        "text": "Please keep your phone on silent.",
+        "translation": "Vui lòng để điện thoại ở chế độ im lặng."
+      },
+      {
+        "text": "The reading room is on the second floor.",
+        "translation": "Phòng đọc nằm ở tầng hai."
+      },
+      {
+        "text": "I need a quiet place to study.",
+        "translation": "Tôi cần một nơi yên tĩnh để học."
+      }
+    ]
+  },
+  {
+    "id": "medium-travel",
+    "title": "Lên đường du lịch",
+    "topic": "Du lịch",
+    "level": "MEDIUM",
+    "description": "Câu dài hơn, tốc độ tự nhiên",
+    "sentences": [
+      {
+        "text": "Our train has been delayed because of heavy rain.",
+        "translation": "Tàu của chúng tôi bị hoãn vì mưa lớn."
+      },
+      {
+        "text": "Passengers should keep their tickets until the end of the journey.",
+        "translation": "Hành khách nên giữ vé đến cuối hành trình."
+      },
+      {
+        "text": "The hotel is within walking distance of the station.",
+        "translation": "Khách sạn nằm trong khoảng cách đi bộ từ ga."
+      },
+      {
+        "text": "We decided to explore the old town before checking in.",
+        "translation": "Chúng tôi quyết định khám phá khu phố cổ trước khi nhận phòng."
+      },
+      {
+        "text": "Booking in advance usually gives you a better price.",
+        "translation": "Đặt trước thường giúp bạn có mức giá tốt hơn."
+      }
+    ]
+  },
+  {
+    "id": "medium-study",
+    "title": "Thói quen học hiệu quả",
+    "topic": "Học tập",
+    "level": "MEDIUM",
+    "description": "Câu dài hơn, tốc độ tự nhiên",
+    "sentences": [
+      {
+        "text": "Taking regular breaks can help you concentrate for longer.",
+        "translation": "Nghỉ đều đặn có thể giúp bạn tập trung lâu hơn."
+      },
+      {
+        "text": "I find it easier to remember words when I use them in sentences.",
+        "translation": "Tôi thấy dễ nhớ từ hơn khi dùng chúng trong câu."
+      },
+      {
+        "text": "The teacher encouraged us to ask questions during the discussion.",
+        "translation": "Giáo viên khuyến khích chúng tôi đặt câu hỏi khi thảo luận."
+      },
+      {
+        "text": "You do not need to understand every word to follow the main idea.",
+        "translation": "Bạn không cần hiểu mọi từ để nắm ý chính."
+      },
+      {
+        "text": "Reviewing your mistakes is just as important as doing new exercises.",
+        "translation": "Xem lại lỗi cũng quan trọng như làm bài tập mới."
+      }
+    ]
+  },
+  {
+    "id": "medium-health",
+    "title": "Sống khỏe mỗi ngày",
+    "topic": "Sức khỏe",
+    "level": "MEDIUM",
+    "description": "Câu dài hơn, tốc độ tự nhiên",
+    "sentences": [
+      {
+        "text": "Getting enough sleep makes a real difference to your mood.",
+        "translation": "Ngủ đủ tạo ra khác biệt rõ rệt cho tâm trạng."
+      },
+      {
+        "text": "Many people spend too much time sitting at their desks.",
+        "translation": "Nhiều người dành quá nhiều thời gian ngồi ở bàn làm việc."
+      },
+      {
+        "text": "A short walk after lunch can improve your energy levels.",
+        "translation": "Đi bộ ngắn sau bữa trưa có thể giúp bạn có thêm năng lượng."
+      },
+      {
+        "text": "Fresh fruit is a convenient alternative to sugary snacks.",
+        "translation": "Trái cây tươi là lựa chọn thay thế tiện lợi cho đồ ăn vặt nhiều đường."
+      },
+      {
+        "text": "Small changes are easier to maintain than strict daily rules.",
+        "translation": "Những thay đổi nhỏ dễ duy trì hơn các quy tắc khắt khe hằng ngày."
+      }
+    ]
+  },
+  {
+    "id": "hard-environment",
+    "title": "Thành phố xanh",
+    "topic": "Môi trường",
+    "level": "HARD",
+    "description": "Ý học thuật, nhiều thông tin",
+    "sentences": [
+      {
+        "text": "Although public transport has improved, many commuters still prefer the convenience of driving.",
+        "translation": "Mặc dù giao thông công cộng đã cải thiện, nhiều người vẫn thích sự tiện lợi của việc lái xe."
+      },
+      {
+        "text": "Reducing household waste requires both practical facilities and a change in consumer habits.",
+        "translation": "Giảm rác thải gia đình cần cả cơ sở vật chất thiết thực và thay đổi thói quen tiêu dùng."
+      },
+      {
+        "text": "The council is considering whether unused land could be converted into community gardens.",
+        "translation": "Hội đồng đang cân nhắc chuyển đất bỏ trống thành vườn cộng đồng."
+      },
+      {
+        "text": "Energy efficient buildings may cost more initially, but they can reduce expenses over time.",
+        "translation": "Các tòa nhà tiết kiệm năng lượng ban đầu có thể đắt hơn nhưng giảm chi phí về lâu dài."
+      },
+      {
+        "text": "Residents who participate in local projects often develop a stronger sense of responsibility.",
+        "translation": "Cư dân tham gia dự án địa phương thường phát triển ý thức trách nhiệm cao hơn."
+      }
+    ]
+  },
+  {
+    "id": "hard-technology",
+    "title": "Công nghệ và cuộc sống",
+    "topic": "Công nghệ",
+    "level": "HARD",
+    "description": "Ý học thuật, nhiều thông tin",
+    "sentences": [
+      {
+        "text": "The widespread use of digital devices has changed the way people access information and communicate.",
+        "translation": "Việc dùng thiết bị số rộng rãi đã thay đổi cách con người tiếp cận thông tin và giao tiếp."
+      },
+      {
+        "text": "While automation can increase productivity, employees may need support to develop new skills.",
+        "translation": "Dù tự động hóa tăng năng suất, nhân viên có thể cần hỗ trợ phát triển kỹ năng mới."
+      },
+      {
+        "text": "Companies should explain clearly how personal information is collected, stored and shared.",
+        "translation": "Công ty nên giải thích rõ cách thu thập, lưu trữ và chia sẻ thông tin cá nhân."
+      },
+      {
+        "text": "Reliable internet access is becoming essential for education, particularly in remote communities.",
+        "translation": "Internet đáng tin cậy đang trở nên thiết yếu cho giáo dục, nhất là ở vùng xa."
+      },
+      {
+        "text": "Rather than replacing human judgement entirely, technology works best when it supports informed decisions.",
+        "translation": "Thay vì thay thế hoàn toàn phán đoán con người, công nghệ hiệu quả nhất khi hỗ trợ quyết định có cơ sở."
+      }
+    ]
+  },
+  {
+    "id": "hard-education",
+    "title": "Học tập suốt đời",
+    "topic": "Giáo dục",
+    "level": "HARD",
+    "description": "Ý học thuật, nhiều thông tin",
+    "sentences": [
+      {
+        "text": "Universities increasingly recognise that practical experience can complement traditional academic knowledge.",
+        "translation": "Các trường đại học ngày càng nhận ra kinh nghiệm thực tế bổ trợ kiến thức học thuật truyền thống."
+      },
+      {
+        "text": "Students who receive constructive feedback are better equipped to identify and address their weaknesses.",
+        "translation": "Sinh viên nhận phản hồi mang tính xây dựng có khả năng nhận ra và khắc phục điểm yếu tốt hơn."
+      },
+      {
+        "text": "Flexible learning opportunities allow adults to continue their education alongside professional responsibilities.",
+        "translation": "Cơ hội học linh hoạt cho phép người lớn tiếp tục học bên cạnh trách nhiệm nghề nghiệp."
+      },
+      {
+        "text": "It is important to distinguish between memorising information and understanding how to apply it.",
+        "translation": "Cần phân biệt ghi nhớ thông tin với hiểu cách áp dụng."
+      },
+      {
+        "text": "An effective education system should encourage curiosity instead of focusing exclusively on examination results.",
+        "translation": "Hệ thống giáo dục hiệu quả nên khuyến khích tò mò thay vì chỉ tập trung vào điểm thi."
+      }
+    ]
+  }
+]

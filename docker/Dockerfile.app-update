@@ -1,0 +1,25 @@
+# syntax=docker/dockerfile:1
+# Update application code while retaining a verified all-in-one AI/database runtime.
+# Use the main Dockerfile for a clean installation on a new machine.
+ARG RUNTIME_IMAGE=easyenglish-all-in-one:local
+FROM maven:3.9.9-eclipse-temurin-17 AS backend
+WORKDIR /build
+COPY backend-eng/pom.xml ./
+COPY backend-eng/src ./src
+RUN --mount=type=cache,target=/root/.m2 MAVEN_OPTS="-Xmx512m -XX:ActiveProcessorCount=2" mvn -B -ntp -DskipTests package
+
+FROM node:22-bookworm-slim AS web
+WORKDIR /build
+COPY frontend/package.json frontend/package-lock.json ./
+RUN --mount=type=cache,target=/root/.npm npm ci --ignore-scripts --no-audit --no-fund
+COPY frontend/index.html frontend/vite.config.js ./
+COPY frontend/public ./public
+COPY frontend/src ./src
+ENV VITE_API_URL=/api NODE_OPTIONS=--max-old-space-size=2048
+RUN npm run build
+
+FROM ${RUNTIME_IMAGE} AS runtime
+COPY --from=backend /build/target/Elearning-0.0.1-SNAPSHOT.jar /opt/english/backend/backend.jar
+RUN rm -rf /var/www/english && mkdir -p /var/www/english
+COPY --from=web /build/build /var/www/english
+COPY ai-service/ielts_ai/conversation/service.py /opt/english/ai-service/ielts_ai/conversation/service.py

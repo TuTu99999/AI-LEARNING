@@ -1,0 +1,38 @@
+{
+  "case_id": "writing-example-not-data",
+  "skill": "writing",
+  "task_or_part": "task2",
+  "prompt": "Replace with the exact task prompt.",
+  "response": "Replace with the anonymized candidate response.",
+  "source_id": "human-study-collection-v1",
+  "source_license": "consented_internal_evaluation",
+  "split": "golden",
+  "normalized_hash": "5265e21cd3784b77ce26d71252190434b3b9090a0b908dc5da88eb081204aab7",
+  "labels": [
+    {
+      "rater_id": "rater-a",
+      "criterion_scores": {
+        "task_response": 6.5,
+        "coherence_cohesion": 6.5,
+        "lexical_resource": 6.5,
+        "grammatical_range_accuracy": 6.5
+      },
+      "overall_band": 6.5,
+      "notes": "Evidence-linked notes.",
+      "labelled_at": "2026-09-22T00:00:00Z"
+    },
+    {
+      "rater_id": "rater-b",
+      "criterion_scores": {
+        "task_response": 6.5,
+        "coherence_cohesion": 6.5,
+        "lexical_resource": 6.5,
+        "grammatical_range_accuracy": 6.5
+      },
+      "overall_band": 6.5,
+      "notes": "Independent evidence-linked notes.",
+      "labelled_at": "2026-09-22T00:00:00Z"
+    }
+  ],
+  "adjudication": null
+}

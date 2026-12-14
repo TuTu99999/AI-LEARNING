@@ -1,0 +1,42 @@
+{
+  "schema_version": "source-registry-v1",
+  "sources": [
+    {
+      "source_id": "kaggle-xntrng15-ielts-writing-dataset",
+      "path": "rag_examples.json#writing",
+      "source_url": "https://www.kaggle.com/datasets/xntrng15/ielts-writing-dataset",
+      "owner": "xntrng15",
+      "license": "CC BY-SA 4.0",
+      "allowed_uses": ["development", "retrieval", "demo_ai_silver"],
+      "status": "APPROVED",
+      "notes": "The source page describes criterion justifications as GPT-5 Mini generated; these are AI-silver, not human examiner labels."
+    },
+    {
+      "source_id": "project-authored-synthetic-speaking-anchors",
+      "path": "rag_examples.json#speaking",
+      "owner": "project",
+      "license": "project_authored_internal_use",
+      "allowed_uses": ["development", "retrieval", "demo_ai_silver"],
+      "status": "APPROVED",
+      "notes": "Synthetic transcript anchors; pronunciation is not audio-grounded."
+    },
+    {
+      "source_id": "speaking-question-bank-v1",
+      "path": "speaking_question_bank.json",
+      "owner": "project",
+      "license": "project_authored_internal_use",
+      "allowed_uses": ["development", "retrieval", "demo"],
+      "status": "APPROVED",
+      "notes": "Original IELTS-style practice prompts; not official IELTS material."
+    },
+    {
+      "source_id": "ielts-public-band-descriptors",
+      "path": "data/rubrics/ielts-public-2025-01",
+      "owner": "IELTS partners",
+      "license": "reference_only_verify_before_redistribution",
+      "allowed_uses": ["rubric_reference"],
+      "status": "APPROVED_FOR_DEMO_REFERENCE",
+      "notes": "Only project-authored summaries and source links are stored; official descriptor text is not redistributed in the corpus."
+    }
+  ]
+}

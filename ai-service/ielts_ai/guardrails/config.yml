@@ -1,0 +1,8 @@
+models: []
+rails:
+  input:
+    flows:
+      - check ielts input
+  output:
+    flows:
+      - check ielts output

@@ -1,0 +1,18 @@
+DATA ATTRIBUTION
+
+The five IELTS-style demo exams derive from LuchoBazz/ielts-ai-dataset,
+licensed CC BY 4.0: https://github.com/LuchoBazz/ielts-ai-dataset
+The project adapts the content, adds passage grouping and explanations, and
+includes project-authored synthetic Speaking prompts. These are practice
+materials, not official IELTS or Cambridge tests.
+
+Writing retrieval examples derive from xntrng15/ielts-writing-dataset,
+CC BY-SA 4.0: https://www.kaggle.com/datasets/xntrng15/ielts-writing-dataset
+Provenance and approved uses are recorded in the bundled
+ai-service/data/licenses/source_registry.json.
+
+The bundled models originate from:
+https://huggingface.co/qdrant/all-MiniLM-L6-v2-onnx
+https://huggingface.co/Systran/faster-whisper-base
+https://huggingface.co/onnx-community/wav2vec2-ljspeech-gruut-ONNX
+Model metadata is retained alongside the local model files.

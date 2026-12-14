@@ -1,0 +1,25 @@
+# IELTS AI service: Flask + FAISS + ONNX inference (no PyTorch)
+
+# Web/API
+flask==3.0.0
+flask-cors==4.0.0
+python-dotenv==1.0.0
+requests>=2.31.0
+nemoguardrails==0.24.1
+numpy>=1.24.0
+pydantic>=2.10,<3
+
+# Local vector retrieval. FastEmbed runs MiniLM with ONNX Runtime.
+faiss-cpu>=1.7.4
+fastembed>=0.7,<1
+
+# Local speech-to-text. faster-whisper runs Whisper with CTranslate2.
+faster-whisper>=1.1,<2
+# faster-whisper 1.2.x still passes metadata_errors, removed by PyAV 19.
+av>=11,<19
+
+# Local phoneme recognition and acoustic prosody, no PyTorch.
+onnxruntime>=1.20,<2
+praat-parselmouth>=0.4.6,<0.5
+cmudict>=1.1,<2
+huggingface-hub>=0.26,<2

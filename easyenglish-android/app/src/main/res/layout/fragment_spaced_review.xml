@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:fillViewport="true" android:background="@color/color_bg_app">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="20dp">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical">
+            <ImageButton android:id="@+id/btnBack" android:layout_width="48dp" android:layout_height="48dp"
+                android:background="@drawable/bg_learning_topic_card" android:contentDescription="Quay lại Learn"
+                android:padding="14dp" android:src="@drawable/ic_story_back" />
+            <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                android:layout_marginHorizontal="12dp" android:text="Ôn từ" android:textColor="#162338"
+                android:textSize="22sp" android:textStyle="bold" />
+            <com.google.android.material.switchmaterial.SwitchMaterial android:id="@+id/swReminder"
+                android:layout_width="wrap_content" android:layout_height="wrap_content" android:minHeight="48dp"
+                android:text="Nhắc ôn" android:textSize="12sp" android:textColor="#64748B"
+                app:switchPadding="8dp" app:thumbTint="@color/story_translation_thumb"
+                app:trackTint="@color/story_translation_track" app:useMaterialThemeColors="false" />
+        </LinearLayout>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="24dp">
+            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                android:layout_marginEnd="8dp" android:minHeight="88dp" android:padding="12dp" android:gravity="center"
+                android:orientation="vertical" android:background="@drawable/bg_learning_topic_card">
+                <TextView android:id="@+id/tvDueCount" style="@style/ReviewStatNumber" android:textColor="#2563EB" />
+                <TextView style="@style/ReviewStatLabel" android:text="Đến hạn" />
+            </LinearLayout>
+            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                android:layout_marginEnd="8dp" android:minHeight="88dp" android:padding="12dp" android:gravity="center"
+                android:orientation="vertical" android:background="@drawable/bg_learning_topic_card">
+                <TextView android:id="@+id/tvReviewedCount" style="@style/ReviewStatNumber" android:textColor="#0F766E" />
+                <TextView style="@style/ReviewStatLabel" android:text="Đã ôn hôm nay" android:gravity="center" />
+            </LinearLayout>
+            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                android:minHeight="88dp" android:padding="12dp" android:gravity="center"
+                android:orientation="vertical" android:background="@drawable/bg_learning_topic_card">
+                <TextView android:id="@+id/tvTotalCount" style="@style/ReviewStatNumber" android:textColor="#162338" />
+                <TextView style="@style/ReviewStatLabel" android:text="Đã lưu" />
+            </LinearLayout>
+        </LinearLayout>
+        <com.google.android.material.progressindicator.LinearProgressIndicator android:id="@+id/progressReview"
+            android:layout_width="match_parent" android:layout_height="2dp" android:layout_marginTop="16dp"
+            android:indeterminate="true" app:indicatorColor="#2563EB" app:trackThickness="2dp" app:trackColor="#DBEAFE" />
+        <TextView android:id="@+id/tvError" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="12dp" android:padding="12dp" android:minHeight="48dp"
+            android:background="@drawable/bg_story_badge" android:backgroundTint="#FEF2F2"
+            android:textColor="#B91C1C" android:textSize="14sp" android:visibility="gone" />
+        <com.google.android.material.card.MaterialCardView android:id="@+id/studyCard"
+            android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20dp"
+            android:visibility="gone" app:cardBackgroundColor="#FFFFFF" app:cardCornerRadius="24dp"
+            app:cardElevation="0dp" app:strokeColor="#E2E8F0" app:strokeWidth="1dp">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical" android:padding="24dp">
+                <TextView android:id="@+id/tvCardState" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:background="@drawable/bg_story_badge" android:backgroundTint="#EAF2FF"
+                    android:paddingHorizontal="10dp" android:paddingVertical="5dp" android:textColor="#1D4ED8" android:textSize="12sp" />
+                <TextView android:id="@+id/tvTerm" android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:layout_marginTop="28dp" android:gravity="center" android:textColor="#162338"
+                    android:textLocale="en" android:textSize="32sp" android:textStyle="bold" />
+                <TextView android:id="@+id/tvPronunciation" android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp" android:gravity="center" android:textColor="#64748B"
+                    android:textSize="15sp" android:visibility="gone" />
+                <TextView android:id="@+id/tvExample" android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:layout_marginTop="16dp" android:gravity="center" android:lineSpacingExtra="3dp"
+                    android:textColor="#64748B" android:textSize="14sp" android:textStyle="italic" android:visibility="gone" />
+                <TextView android:id="@+id/tvRecallHint" android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:layout_marginTop="24dp" android:gravity="center" android:text="Thử nhớ nghĩa trước khi mở đáp án."
+                    android:textColor="#64748B" android:textSize="13sp" />
+                <com.google.android.material.button.MaterialButton android:id="@+id/btnReveal"
+                    android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="56dp"
+                    android:layout_marginTop="20dp" android:text="Hiện nghĩa" android:textAllCaps="false"
+                    android:textColor="#FFFFFF" android:textSize="15sp" app:backgroundTint="#2563EB" app:cornerRadius="14dp" />
+                <TextView android:id="@+id/tvMeaning" android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:layout_marginTop="24dp" android:background="@drawable/bg_story_badge" android:backgroundTint="#F0FAF7"
+                    android:padding="18dp" android:gravity="center" android:lineSpacingExtra="3dp"
+                    android:textColor="#0F766E" android:textSize="20sp" android:textStyle="bold" android:visibility="gone" />
+                <LinearLayout android:id="@+id/ratingPanel" android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:layout_marginTop="24dp" android:orientation="vertical" android:visibility="gone">
+                    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="12dp"
+                        android:text="Bạn nhớ từ này thế nào?" android:textColor="#64748B" android:textSize="13sp" />
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+                        <com.google.android.material.button.MaterialButton android:id="@+id/btnAgain" style="@style/ReviewRatingButton"
+                            android:layout_marginEnd="6dp" android:text="Quên" android:textColor="#B91C1C" app:backgroundTint="#FEF2F2" />
+                        <com.google.android.material.button.MaterialButton android:id="@+id/btnHard" style="@style/ReviewRatingButton"
+                            android:layout_marginStart="6dp" android:text="Khó" android:textColor="#92400E" app:backgroundTint="#FFF7E6" />
+                    </LinearLayout>
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp">
+                        <com.google.android.material.button.MaterialButton android:id="@+id/btnGood" style="@style/ReviewRatingButton"
+                            android:layout_marginEnd="6dp" android:text="Nhớ" android:textColor="#1D4ED8" app:backgroundTint="#EAF2FF" />
+                        <com.google.android.material.button.MaterialButton android:id="@+id/btnEasy" style="@style/ReviewRatingButton"
+                            android:layout_marginStart="6dp" android:text="Dễ" android:textColor="#0F766E" app:backgroundTint="#E6F6F2" />
+                    </LinearLayout>
+                </LinearLayout>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+        <com.google.android.material.card.MaterialCardView android:id="@+id/emptyCard"
+            android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20dp"
+            android:visibility="gone" app:cardBackgroundColor="#FFFFFF" app:cardCornerRadius="24dp"
+            app:cardElevation="0dp" app:strokeColor="#E2E8F0" app:strokeWidth="1dp">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical" android:padding="28dp" android:gravity="center_horizontal">
+                <ImageView android:layout_width="64dp" android:layout_height="64dp" android:padding="18dp"
+                    android:background="@drawable/bg_story_badge" android:backgroundTint="#E6F6F2"
+                    android:src="@drawable/ic_learning_book" android:importantForAccessibility="no" app:tint="#0F766E" />
+                <TextView android:id="@+id/tvEmptyTitle" android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:layout_marginTop="20dp" android:gravity="center" android:text="Đã ôn xong!"
+                    android:textColor="#162338" android:textSize="23sp" android:textStyle="bold" />
+                <TextView android:id="@+id/tvNextReview" android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp" android:gravity="center" android:lineSpacingExtra="3dp"
+                    android:textColor="#64748B" android:textSize="14sp" />
+                <com.google.android.material.button.MaterialButton android:id="@+id/btnRefresh"
+                    android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="52dp"
+                    android:layout_marginTop="24dp" android:text="Kiểm tra lại" android:textAllCaps="false"
+                    android:textColor="#FFFFFF" app:backgroundTint="#2563EB" app:cornerRadius="14dp" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+    </LinearLayout>
+</ScrollView>

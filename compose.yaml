@@ -1,0 +1,32 @@
+name: easyenglish
+services:
+  english:
+    image: easyenglish-all-in-one:local
+    build:
+      context: .
+      dockerfile: Dockerfile
+    init: true
+    restart: unless-stopped
+    env_file:
+      - path: ./docker/local/runtime.env
+        format: raw
+    environment:
+      DB_URL: jdbc:mysql://127.0.0.1:3306/elearning2?useUnicode=true&characterEncoding=UTF-8&serverTimezone=Asia/Ho_Chi_Minh
+      DB_USERNAME: easyenglish
+      REDIS_HOST: 127.0.0.1
+      REDIS_PORT: '6379'
+      AI_SERVICE_URL: http://127.0.0.1:5000
+      LEARNING_AUDIO_DIR: /data/learning-audio
+      OPENAI_BASE_URL: http://127.0.0.1:20128/v1
+      CHATBOT_PROVIDER_BASE_URL: http://127.0.0.1:20128/v1
+      WEB_CORS_ORIGINS: http://localhost:8088,http://127.0.0.1:8088,http://localhost:8080,http://127.0.0.1:8080,http://localhost:5173,http://127.0.0.1:5173
+    ports:
+      - '127.0.0.1:${WEB_PORT:-8088}:8080'
+      - '127.0.0.1:${BACKEND_PORT:-8081}:8081'
+      - '127.0.0.1:${ROUTER_PORT:-20129}:20128'
+    volumes:
+      - english-data:/data
+      - ./docker/local/router-seed:/seed/router:ro
+    stop_grace_period: 45s
+volumes:
+  english-data:

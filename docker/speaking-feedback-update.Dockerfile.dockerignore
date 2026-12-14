@@ -1,0 +1,7 @@
+**
+!ai-service/
+!ai-service/ielts_ai/
+!ai-service/ielts_ai/agents/
+!ai-service/ielts_ai/agents/feedback.py
+!ai-service/ielts_ai/speaking/
+!ai-service/ielts_ai/speaking/pronunciation_feedback.py

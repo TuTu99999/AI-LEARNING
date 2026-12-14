@@ -1,0 +1,59 @@
+# Environment variables
+.env
+*.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+.venv/
+ENV/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Audio files (optional - remove if you want to track them)
+*.mp3
+*.wav
+*.webm
+
+# Logs
+*.log
+
+# Local async evaluation state
+data/runtime/
+models/
+
+!data/test_cases/speaking_mock_01_audio/*.wav
+!models/
+models/*
+!models/README.md

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:layout_marginBottom="16dp" app:cardCornerRadius="20dp"
+    app:cardElevation="0dp" app:strokeColor="#DFE7F2" app:strokeWidth="1dp" app:cardBackgroundColor="@color/white">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="18dp">
+        <TextView android:id="@+id/tvPartLabel" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:background="@drawable/bg_detail_badge" android:paddingHorizontal="12dp" android:paddingVertical="8dp"
+            android:textSize="14sp" android:textStyle="bold" android:textColor="#285BEA" />
+        <TextView android:id="@+id/tvPartQuestion" style="@style/HistoryDetailBody"
+            android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp"
+            android:textSize="14sp" android:textColor="#68778E" />
+        <TextView style="@style/WritingHistorySectionLabel" android:text="Bài nói của bạn" />
+        <TextView android:id="@+id/tvPartAnswer" style="@style/WritingHistorySectionBody"
+            android:fontFamily="sans-serif" android:textStyle="normal" android:textColor="#334155" android:textSize="16sp" />
+        <View android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginTop="20dp" android:background="#E8EDF5" />
+        <TextView style="@style/WritingHistorySectionLabel" android:text="Nhận xét" android:textColor="#087E75" />
+        <LinearLayout android:id="@+id/partComments" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" />
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

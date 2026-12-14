@@ -1,0 +1,12 @@
+**
+!backend-eng/
+!backend-eng/target/
+!backend-eng/target/Elearning-0.0.1-SNAPSHOT.jar
+!ai-service/
+!ai-service/ielts_ai/
+!ai-service/ielts_ai/app.py
+!ai-service/ielts_ai/runtime.py
+!ai-service/ielts_ai/conversation/
+!ai-service/ielts_ai/conversation/**
+!ai-service/ielts_ai/routes/
+!ai-service/ielts_ai/routes/conversation.py

@@ -1,0 +1,5 @@
+**
+!ai-service/
+!ai-service/ielts_ai/
+!ai-service/ielts_ai/conversation/
+!ai-service/ielts_ai/conversation/service.py

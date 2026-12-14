@@ -1,0 +1,122 @@
+{
+  "mock": "01",
+  "label_source": "synthetic-development-targets",
+  "tolerance": 0.5,
+  "note": "Original practice answers and synthetic TTS audio. Target bands are development hypotheses, not examiner-certified gold. TTS pronunciation is not representative of a learner at the target band.",
+  "rubric_source": "https://ielts.org/cdn/ielts-guides/ielts-speaking-band-descriptors.pdf",
+  "questions": {
+    "part1": [
+      "Do you work or are you a student?",
+      "What part of your work or studies do you enjoy most?",
+      "How do you usually organise your working day?"
+    ],
+    "part2": ["Describe a useful object in your home. You should say what it is, when you got it, how you use it, and explain why it is useful to you."],
+    "part3": [
+      "Why do people replace useful objects before they stop working?",
+      "How has technology changed the products people use at home?",
+      "Should manufacturers be responsible for making products last longer?"
+    ]
+  },
+  "samples": [
+    {
+      "target_band": 5.0,
+      "rate_percent": -8,
+      "sentence_pause_ms": 850,
+      "parts": {
+        "part1": [
+          "Um, I am student at a university in Hanoi. I study computer because I like computer very much. I am in second year now. My course have many subjects and some subjects is difficult for me. I want get a job in computer company after finish university.",
+          "I like, um, the practical lesson most. We making small websites and it is interesting. I like it because I can see my result. Sometimes my website don't work, but my friend help me. The other lessons is more boring because there is many theory.",
+          "I usually wake up at seven and go to university. After lunch I do homework. I don't have, um, a good plan. Sometimes I forget the work and do it very late. At evening I use computer again and then I sleeping at eleven."
+        ],
+        "part2": [
+          "Um, I want talk about my rice cooker. It is a useful thing in my home. My mother buy it last year, no, sorry, two years ago. It is white and not very big. We put it in kitchen near the window. I use it almost every day. First I wash rice and put water in it. Then I pressing the button and wait. I don't need watching it all the time. Before we have this thing, my mother make rice in a pot and sometimes the rice is burn. This one is easier. Um, it is useful because I am busy with study and my mother is busy too. We can cooking rice when we doing other work. Last week I try make soup with it. The soup not very good, but the rice is good. I think it save our time and it is, um, important for our family."
+        ],
+        "part3": [
+          "Um, I think people replace things because they want new things. A new phone look better and have better camera. Their friends have new phones so they want it too. The old one still work but they don't like it anymore. Also, advertisements make people buy things. I think it is not good because it waste money.",
+          "Technology make things easier. For example, before people wash clothes by hand, but now they use machine. It save time. Also, people can use phone to control some things in house. Um, I don't know many about that, but I see it on television. The problem is these things is expensive.",
+          "Yes, they should make product last longer because people pay money for it. If it break very quick then people is unhappy. They need buy again and this is bad for environment. Um, company should make it stronger. But I think company want sell more, so maybe they don't want do this."
+        ]
+      }
+    },
+    {
+      "target_band": 6.0,
+      "rate_percent": -2,
+      "sentence_pause_ms": 450,
+      "parts": {
+        "part1": [
+          "I'm a second-year student at a university in Hanoi, and my subject is computer science. I chose it because I've always enjoyed using computers and I wanted to understand how programs work. Some subjects are quite difficult, especially mathematics, but I think the course will give me more job opportunities.",
+          "I enjoy the practical classes most because we can use what we've learned to make something. Recently we made a simple website for a shop. It wasn't perfect, but I felt pleased when it finally worked. I also enjoy working with my classmates, although sometimes everyone have different ideas.",
+          "I usually write a list of things I need to do in the morning. I go to classes first and do homework in the afternoon. If there's a big assignment, I try to start early, but, um, I sometimes leave it until the last day. I'm still learning to manage my time better."
+        ],
+        "part2": [
+          "I'd like to describe a rice cooker that we have in our kitchen. My mother bought it about two years ago because our old one stopped working. It's white, quite small, and has several buttons for different types of food. I use it nearly every day, especially when my parents are at work. I put the rice and water inside and choose the cooking mode. After that, I can do my homework while it cooks. What I like is that it keeps the rice warm, so we don't all have to eat at the same time. Before we bought it, cooking dinner was more difficult because we had to watch the pot. Once I tried cooking soup in it. I put too much water, so it wasn't very successful, but I'm getting better at using the different settings. It's useful because it saves time and makes cooking easier for everyone. It's not an expensive or exciting object, but if it suddenly broke, I think our family would really miss it."
+        ],
+        "part3": [
+          "I think advertising is one reason. Companies keep showing new models and telling people that they are better. People may also replace a phone because they want a better camera or because their friends have newer ones. Sometimes there's a real benefit, but in other cases the old product is perfectly useful. I think people should consider whether they really need a new one.",
+          "Technology has made many household products easier to use. Washing machines and robot cleaners can do jobs which used to take a lot of time. Some products can now be controlled with a phone, which is convenient. However, if the software doesn't work, people may find it difficult to use the product. This can be a problem for older people who aren't familiar with technology.",
+          "Yes, because customers expect products to work for a reasonable time. If things break quickly, people waste money and we produce more rubbish. Manufacturers could make spare parts easier to find. However, stronger materials may cost more, so the products could become more expensive. I think there should be a balance between the price and how long something lasts."
+        ]
+      }
+    },
+    {
+      "target_band": 7.0,
+      "rate_percent": 3,
+      "sentence_pause_ms": 230,
+      "parts": {
+        "part1": [
+          "I'm currently studying computer science at a university in Hanoi. I'm in my second year, so the course has become more specialised than it was initially. I was drawn to the subject because I enjoy solving practical problems. Although the workload can be demanding, I find it satisfying to build something that other people can actually use.",
+          "Definitely the project work. In lectures, concepts sometimes feel rather abstract, whereas a project gives them a clear purpose. For example, our group recently developed a booking website for a small sports club. There were a few setbacks, particularly when we tried connecting the database, but getting it running gave us a real sense of achievement.",
+          "I tend to plan around deadlines rather than follow a rigid timetable. Each morning I identify two or three priorities and deal with the hardest one while I'm still fresh. That usually works well, although group meetings can throw the schedule off. If that happens, I move the less urgent tasks to the following day."
+        ],
+        "part2": [
+          "One object I rely on at home is a rice cooker, which my mother bought about two years ago. It replaced an older model that had started switching itself off unexpectedly. The new one is fairly compact, with a removable inner pot and a straightforward digital display. I wouldn't describe it as cutting-edge, but it does its job reliably. I mainly use it to prepare rice before my parents return from work. Once I've washed the rice and added the right amount of water, I can leave it alone and get on with my university assignments. The warming function is particularly useful because we rarely arrive home at exactly the same time. Something that surprised me was how versatile it is. When I was ill last winter, I used it to make porridge, and recently I tried steaming vegetables in the small basket above the rice. I still occasionally get the quantities wrong, so I'm not claiming to be an expert cook. What makes it valuable is the amount of attention it saves. Without it, someone would have to stand over a pot and check whether the water had boiled away. It's a modest household object, but it makes our daily routine noticeably less stressful."
+        ],
+        "part3": [
+          "A lot of it comes down to the appeal of novelty. Advertising encourages people to associate a new device with being successful or up to date, even when the practical improvement is fairly small. There are genuine reasons to upgrade, such as losing access to security updates. However, I think people sometimes confuse wanting a new feature with actually needing one.",
+          "Products have become more automated and, increasingly, connected to one another. A washing machine can adjust its cycle automatically, while a heating system can be controlled remotely. That can reduce wasted energy as well as save effort. The drawback is that a simple appliance now depends on software. If the company stops supporting it, a perfectly good machine may become much less useful.",
+          "Yes, to a reasonable extent. Manufacturers control the design and availability of spare parts, so they are in a good position to improve durability. I would support a requirement to provide repair information for several years. At the same time, consumers shouldn't expect an extremely cheap product to last forever. Clear information about repair costs would help people make more sensible choices."
+        ]
+      }
+    },
+    {
+      "target_band": 7.5,
+      "rate_percent": 4,
+      "sentence_pause_ms": 170,
+      "parts": {
+        "part1": [
+          "I'm a second-year computer science student in Hanoi. What initially attracted me was the creative side of programming: you can take a fairly vague idea and turn it into something tangible. The degree is more theoretical than I'd expected, but that foundation is starting to pay off as we tackle more substantial projects.",
+          "The collaborative projects, without a doubt. They force us to explain our thinking rather than simply write code that works for us personally. In one recent project, I had to redesign a booking page after testing it with users. It was frustrating at first, but their reactions taught me more than getting a good mark would have.",
+          "I keep a short priority list and set aside an uninterrupted block for whichever task requires the most concentration. I used to schedule every minute, but that became counterproductive whenever something unexpected came up. Now I leave some room for delays, which makes the plan easier to stick to."
+        ],
+        "part2": [
+          "I'd probably choose our rice cooker, an appliance that looks rather unremarkable but earns its place in the kitchen every day. My mother bought it two years ago after the previous one developed an unreliable switch. It's a compact white model with a removable pot and a handful of clearly labelled settings. Nothing about it is particularly flashy. Most evenings, I prepare the rice while my parents are still at work. Once I've measured the water, I can concentrate on an assignment instead of hovering over the stove. Since we don't always get home together, the warming function also means that nobody has to eat cold rice or wait for a second batch. I've gradually discovered that it can do more than I first assumed. Last winter, for instance, I made porridge in it when I was recovering from a cold. I also steam vegetables in the basket above the rice, so a simple meal needs only one appliance and very little washing-up. Its main value, though, isn't any single feature. It's the predictability it brings to a busy household. Dinner is one less thing to coordinate, and that frees up time for us to sit down and talk. If it broke tomorrow, I suspect we'd notice the inconvenience immediately, even though we normally take it for granted."
+        ],
+        "part3": [
+          "There are practical reasons, but social pressure often plays a bigger role than people admit. Owning the latest device can signal that you're keeping up, and advertising makes last year's model seem outdated surprisingly quickly. I wouldn't dismiss every upgrade as wasteful: improved accessibility or security can genuinely matter. The question is whether the improvement justifies discarding something that still serves its purpose.",
+          "The main shift is from appliances that perform a single task to systems that anticipate or coordinate several tasks. A thermostat can learn a household's routine, for instance, rather than simply respond to a button. That convenience has a price: maintenance becomes more complicated, and users depend on continued software support. So a product may be technologically advanced yet less resilient over the long term.",
+          "I think responsibility should be shared, but manufacturers have the greatest influence at the design stage. A device with a replaceable battery is much easier to keep using than one that has to be thrown away when the battery fails. Governments could require spare parts and transparent repair information without dictating every design decision. Consumers, meanwhile, need to consider lifetime cost rather than just the initial price."
+        ]
+      }
+    },
+    {
+      "target_band": 8.0,
+      "rate_percent": 5,
+      "sentence_pause_ms": 120,
+      "parts": {
+        "part1": [
+          "I'm studying computer science in Hanoi, currently in my second year. I was initially fascinated by what software could do, but increasingly it's the decisions behind it that interest me: why one design is intuitive and another leaves people baffled. That combination of logic and creativity is what keeps the subject engaging for me.",
+          "I get the most out of projects involving real users. It's quite humbling to discover that a feature you thought was obvious makes no sense to somebody else. We recently built a booking system for a sports club, and observing how people used it changed our priorities completely. It made the work feel purposeful rather than merely academic.",
+          "I organise the day around my energy levels as well as deadlines. I reserve the morning for concentrated work, then fit meetings and administrative tasks around it. The plan is deliberately flexible; if I spend longer than expected on a problem, I rearrange the less urgent work instead of rushing through everything just to tick boxes."
+        ],
+        "part2": [
+          "The object that comes to mind is our rice cooker, which is hardly glamorous but probably contributes more to our household than several much more expensive gadgets. My mother bought it two years ago when the switch on our previous model started failing. It's a small white appliance with a removable pot and a simple display, and its controls are refreshingly straightforward. I normally set it up before my parents come home. After measuring the rice and water, I can return to my coursework knowing that dinner is quietly taking care of itself. Because our schedules don't always coincide, the warming function is especially helpful: whoever arrives last still gets a proper meal without creating extra work for anyone else. Over time, I've found other uses for it. When I had a cold last winter, I made porridge, and nowadays I often steam vegetables above the rice. That means fewer pans to wash and less energy spent coordinating different parts of a meal. What I appreciate most is its reliability. You don't have to negotiate with an app, remember a password, or keep checking whether something has gone wrong. It just performs a familiar task consistently. That may sound like a small benefit, but removing one recurring source of hassle makes a noticeable difference when everyone is busy. In fact, it's exactly the sort of object you barely think about until you suddenly have to manage without it."
+        ],
+        "part3": [
+          "Partly because the meaning of a product extends beyond its function. A phone can be a status symbol, so replacing it may satisfy a social need even if it adds little practical value. Marketing amplifies that effect by presenting incremental improvements as essential. Still, upgrades aren't inherently irrational. If an older device no longer receives security updates, replacement may be prudent; what concerns me is when artificially shortened support creates that necessity.",
+          "Technology has shifted household products towards automation and interconnection. Appliances can optimise energy use or adapt to a family's habits, which can be genuinely beneficial. But we should distinguish convenience from dependence. When a basic function requires a remote server or a subscription, ownership becomes conditional on a company's continuing cooperation. The most useful innovation, in my view, improves efficiency while allowing the product to remain functional independently.",
+          "Yes, although responsibility needs to translate into specific obligations rather than vague promises. Manufacturers could guarantee access to replacement parts, publish repair instructions and provide software support for a stated period. That would give buyers meaningful information about a product's likely lifespan. There are trade-offs: greater durability can increase the upfront price, and some components are difficult to replace safely. But transparent standards would allow those constraints to be discussed honestly instead of treating premature disposal as inevitable."
+        ]
+      }
+    }
+  ]
+}

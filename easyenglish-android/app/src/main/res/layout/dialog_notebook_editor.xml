@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent" android:background="#FFFFFF"
+    android:orientation="vertical" android:padding="20dp" android:theme="@style/NotebookTypography">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:minHeight="56dp">
+        <com.google.android.material.button.MaterialButton android:id="@+id/backNotebookEditor" style="@style/ConversationIconButton"
+            app:icon="@drawable/ic_conversation_back" android:contentDescription="Quay lại sổ tay"
+            app:backgroundTint="@android:color/transparent" app:elevation="0dp" android:stateListAnimator="@null" />
+        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+            android:text="Chỉnh sửa" android:textColor="#1D293D" android:textStyle="bold" android:textSize="20sp" android:layout_marginStart="8dp" />
+        <com.google.android.material.button.MaterialButton android:id="@+id/doneNotebookEditor" style="@style/Widget.MaterialComponents.Button.TextButton"
+            android:layout_width="wrap_content" android:layout_height="wrap_content" android:minHeight="48dp" android:minWidth="64dp"
+            android:text="Xong" android:textAllCaps="false" android:textColor="#2861EF" android:textSize="15sp" android:textStyle="bold" android:letterSpacing="0" />
+    </LinearLayout>
+    <androidx.appcompat.widget.AppCompatTextView android:id="@+id/notebookEditorStatus"
+        android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:layout_marginBottom="12dp"
+        android:text="Đã lưu trên máy" android:textColor="#68778E" android:textSize="12sp"
+        android:drawablePadding="6dp" app:drawableStartCompat="@drawable/ic_conversation_check" app:drawableTint="#8491A6"
+        android:gravity="center_vertical" android:accessibilityLiveRegion="polite" />
+    <androidx.core.widget.NestedScrollView android:id="@+id/notebookEditorScroll"
+        android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"
+        android:fillViewport="true" android:clipToPadding="false">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+            <androidx.appcompat.widget.AppCompatEditText android:id="@+id/notebookEditorTitle"
+                android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="64dp"
+                android:background="@android:color/transparent" android:hint="Tiêu đề ghi chú" android:textColor="#1D293D"
+                android:textColorHint="#A0ABBD" android:textSize="24sp" android:textStyle="bold" android:gravity="top|start"
+                android:paddingTop="14dp" android:paddingBottom="16dp" android:paddingHorizontal="0dp" android:maxLength="200"
+                android:inputType="textCapSentences|textMultiLine" android:imeOptions="flagNoExtractUi" />
+            <View android:layout_width="match_parent" android:layout_height="1dp" android:background="#E2E8F2" />
+            <androidx.appcompat.widget.AppCompatEditText android:id="@+id/notebookEditorContent"
+                android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="260dp"
+                android:background="@android:color/transparent" android:hint="Bạn muốn ghi lại điều gì?"
+                android:textColor="#344256" android:textColorHint="#A0ABBD" android:textSize="16sp" android:gravity="top|start"
+                android:lineSpacingExtra="6dp" android:paddingHorizontal="0dp" android:paddingVertical="20dp" android:maxLength="25000"
+                android:inputType="textCapSentences|textMultiLine" android:imeOptions="flagNoExtractUi" />
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+    <LinearLayout android:id="@+id/notebookEditorCloudPanel" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp"
+        android:orientation="horizontal" android:gravity="center_vertical" android:padding="12dp" android:background="@drawable/bg_notebook_segments">
+        <ImageView android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/ic_notebook_cloud_up" android:importantForAccessibility="no" />
+        <TextView android:id="@+id/notebookEditorCloudStatus" android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1" android:layout_marginHorizontal="10dp" android:text="Chỉ lưu trên máy"
+            android:textSize="12sp" android:textColor="#516178" />
+        <com.google.android.material.button.MaterialButton android:id="@+id/saveNotebookEditorCloud"
+            android:layout_width="wrap_content" android:layout_height="wrap_content" android:minHeight="48dp" android:maxWidth="148dp"
+            android:text="Lưu lên tài khoản" android:textAllCaps="false" android:letterSpacing="0" android:textSize="12sp" android:maxLines="3"
+            android:paddingHorizontal="12dp" android:paddingVertical="10dp" android:textColor="#FFFFFF"
+            app:backgroundTint="#2861EF" app:cornerRadius="12dp" android:insetTop="0dp" android:insetBottom="0dp" />
+    </LinearLayout>
+</LinearLayout>

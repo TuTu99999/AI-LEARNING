@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="wrap_content" android:background="@drawable/bg_notebook_detail"
+    android:clipToOutline="true" android:overScrollMode="never" android:scrollbars="none" android:theme="@style/NotebookTypography">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="24dp">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical">
+            <TextView android:id="@+id/detailType" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                android:text="TỪ VỰNG" android:textColor="#2861EF" android:textStyle="bold" android:textSize="12sp" android:letterSpacing="0.08" />
+            <com.google.android.material.button.MaterialButton android:id="@+id/closeNotebookDetail" style="@style/ConversationIconButton"
+                app:icon="@drawable/ic_conversation_close" app:backgroundTint="#F2F5FA" app:cornerRadius="24dp" app:elevation="0dp"
+                android:stateListAnimator="@null" android:contentDescription="Đóng chi tiết" />
+        </LinearLayout>
+        <TextView android:id="@+id/detailTitle" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="4dp" android:textSize="26sp" android:textStyle="bold" android:textColor="#1D293D" android:accessibilityHeading="true" />
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20dp"
+            android:orientation="vertical" android:padding="16dp" android:background="@drawable/bg_notebook_definition">
+            <TextView android:id="@+id/detailMeaningLabel" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:text="Nghĩa" android:textSize="12sp" android:textColor="#47857C" />
+            <TextView android:id="@+id/detailMeaning" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="6dp" android:textSize="18sp" android:textStyle="bold" android:textColor="#087E75" android:lineSpacingExtra="4dp" android:textIsSelectable="true" />
+        </LinearLayout>
+        <LinearLayout android:id="@+id/detailExampleGroup" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical" android:layout_marginTop="22dp">
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Ví dụ"
+                android:textSize="13sp" android:textStyle="bold" android:textColor="#68778E" />
+            <TextView android:id="@+id/detailExample" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="8dp" android:textSize="15sp" android:textStyle="italic" android:textColor="#344256" android:lineSpacingExtra="5dp" android:textIsSelectable="true" />
+        </LinearLayout>
+        <LinearLayout android:id="@+id/detailExplanationGroup" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical" android:layout_marginTop="20dp">
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Ghi nhớ"
+                android:textSize="13sp" android:textStyle="bold" android:textColor="#68778E" />
+            <TextView android:id="@+id/detailExplanation" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="8dp" android:textSize="14sp" android:textColor="#516178" android:lineSpacingExtra="4dp" android:textIsSelectable="true" />
+        </LinearLayout>
+        <com.google.android.material.button.MaterialButton android:id="@+id/doneNotebookDetail"
+            android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="50dp" android:layout_marginTop="24dp"
+            android:text="Đóng" android:textSize="15sp" android:textAllCaps="false" android:textStyle="bold" android:letterSpacing="0"
+            android:textColor="#FFFFFF" android:paddingVertical="12dp" android:insetTop="0dp" android:insetBottom="0dp"
+            app:backgroundTint="#2861EF" app:cornerRadius="14dp" app:elevation="0dp" android:stateListAnimator="@null" />
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

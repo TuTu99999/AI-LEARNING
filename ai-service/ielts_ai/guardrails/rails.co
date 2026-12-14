@@ -1,0 +1,29 @@
+define flow check ielts input
+  $allowed = execute ielts_check_input
+  if not $allowed
+    bot refuse to respond
+    stop
+
+define flow check ielts output
+  $allowed = execute ielts_check_output
+  if not $allowed
+    bot refuse to respond
+    stop
+
+define bot refuse to respond
+  "IELTS_GUARDRAIL_BLOCKED"
+
+define flow ielts retrieval policy
+  event IeltsRetrievalCheck
+  $decision = execute ielts_check_retrieval(payload=$payload)
+  create event IeltsPolicyDecision(decision=$decision)
+
+define flow ielts dialog policy
+  event IeltsDialogCheck
+  $decision = execute ielts_check_dialog(payload=$payload)
+  create event IeltsPolicyDecision(decision=$decision)
+
+define flow ielts execution policy
+  event IeltsExecutionCheck
+  $decision = execute ielts_check_execution(payload=$payload)
+  create event IeltsPolicyDecision(decision=$decision)

@@ -1,0 +1,29 @@
+{
+  "rubric_version": "ielts-public-2025-01",
+  "status": "APPROVED_FOR_DEMO_AI_SILVER",
+  "effective_date": "2023-05-01",
+  "skills": {
+    "writing": {
+      "criteria": [
+        "task_achievement_or_response",
+        "coherence_cohesion",
+        "lexical_resource",
+        "grammatical_range_accuracy"
+      ],
+      "source_url": "https://cdn.ielts.org/Guides/ielts-writing-band-descriptors.pdf"
+    },
+    "speaking": {
+      "criteria": [
+        "fluency_coherence",
+        "lexical_resource",
+        "grammatical_range_accuracy",
+        "pronunciation"
+      ],
+      "source_url": "https://ielts.org/cdn/ielts-guides/ielts-speaking-band-descriptors.pdf"
+    }
+  },
+  "retrieved_at": "2026-09-22",
+  "document_path": "criteria.jsonl",
+  "approval_scope": "owner-approved demo AI-silver evaluation only",
+  "notes": "Version lock and normalized criterion summaries are approved for the demo AI-silver pipeline. This is not official IELTS examiner certification."
+}

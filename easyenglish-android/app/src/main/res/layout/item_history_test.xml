@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="11dp"
+    app:cardCornerRadius="19dp" app:cardElevation="0dp" app:cardBackgroundColor="#FFFFFF" app:strokeColor="#E1E8F3" app:strokeWidth="1dp">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="14dp">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical">
+            <ImageView android:id="@+id/historySkillIcon" android:layout_width="42dp" android:layout_height="44dp"
+                android:padding="10dp" android:background="@drawable/bg_story_badge" android:backgroundTint="#E5F5F1"
+                android:src="@drawable/ic_conversation_mic" app:tint="#12998D" android:importantForAccessibility="no" />
+            <LinearLayout android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:orientation="vertical" android:layout_marginStart="11dp" android:layout_marginEnd="8dp">
+                <TextView android:id="@+id/tvSkillName" android:layout_width="wrap_content" android:layout_height="wrap_content" android:visibility="gone" />
+                <TextView android:id="@+id/tvNameExam" android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:textSize="14sp" android:textStyle="bold" android:textColor="#1D2E47" />
+                <TextView android:id="@+id/tvDateExam" android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:layout_marginTop="7dp" android:textSize="11sp" android:textColor="#8B99AE" />
+            </LinearLayout>
+            <LinearLayout android:id="@+id/lnBand" android:layout_width="wrap_content" android:minWidth="52dp" android:layout_height="wrap_content" android:orientation="vertical" android:gravity="center">
+                <TextView android:id="@+id/tvBandScore" android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center" android:textSize="26sp" android:textStyle="bold" android:textColor="#2861EF" />
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center" android:text="Band" android:textSize="10sp" android:textColor="#95A2B7" />
+            </LinearLayout>
+        </LinearLayout>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:layout_marginTop="3dp">
+            <TextView android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content"
+                android:text="Hoàn thành" android:textSize="11sp" android:textColor="#19A96B"
+                android:drawableStart="@drawable/ic_learn_completed" android:drawablePadding="5dp" />
+            <TextView android:id="@+id/btnViewDetails" android:layout_width="wrap_content" android:layout_height="44dp" android:gravity="center"
+                android:text="Xem chi tiết" android:textSize="12sp" android:textColor="#2C61EF" android:paddingStart="8dp"
+                android:drawableEnd="@drawable/ic_conversation_arrow" android:drawablePadding="7dp"
+                android:clickable="true" android:focusable="true" android:contentDescription="Xem chi tiết bài thi" />
+        </LinearLayout>
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

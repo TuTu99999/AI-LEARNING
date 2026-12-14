@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical"
+    android:background="#F5F8FF" android:paddingStart="20dp" android:paddingEnd="20dp" android:paddingTop="8dp" android:paddingBottom="8dp">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="56dp" android:gravity="center_vertical" android:paddingVertical="4dp">
+        <com.google.android.material.button.MaterialButton android:id="@+id/closeConversation" style="@style/ConversationIconButton"
+            app:icon="@drawable/ic_conversation_back" android:contentDescription="Quay lại" />
+        <TextView android:id="@+id/conversationTitle" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content"
+            android:layout_marginHorizontal="4dp" android:text="Luyện giao tiếp" android:textSize="20sp" android:textStyle="bold" android:textColor="#1D293D" />
+        <com.google.android.material.button.MaterialButton android:id="@+id/conversationMore" style="@style/ConversationIconButton"
+            app:icon="@drawable/ic_conversation_history" android:contentDescription="Lịch sử trò chuyện" />
+    </LinearLayout>
+    <TextView android:id="@+id/conversationMessage" android:layout_width="match_parent" android:layout_height="wrap_content" android:padding="10dp"
+        android:textColor="#9A4B0A" android:textSize="13sp" android:visibility="gone" android:background="@drawable/bg_conversation_panel" android:accessibilityLiveRegion="polite" />
+    <com.google.android.material.button.MaterialButton android:id="@+id/retryConversation" style="@style/Widget.MaterialComponents.Button.TextButton"
+        android:layout_width="match_parent" android:layout_height="48dp" android:text="Thử lại" android:textAllCaps="false" android:textColor="#2861EF" android:visibility="gone" />
+    <LinearLayout android:id="@+id/taskPanel" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:background="@drawable/bg_conversation_panel" android:padding="12dp" android:visibility="gone">
+        <LinearLayout android:id="@+id/taskSummary" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="48dp"
+            android:gravity="center_vertical" android:clickable="true" android:focusable="true" android:background="?attr/selectableItemBackground" android:contentDescription="Xem nhiệm vụ">
+            <TextView android:id="@+id/conversationLevel" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Dễ" android:textColor="#2861EF" android:textStyle="bold" android:textSize="13sp" android:paddingEnd="14dp" />
+            <LinearLayout android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:orientation="vertical">
+                <TextView android:id="@+id/taskProgressLabel" android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:text="0/3 nhiệm vụ" android:textSize="12sp" android:textColor="#516178" />
+                <ProgressBar android:id="@+id/taskProgress" style="?android:attr/progressBarStyleHorizontal" android:layout_width="match_parent"
+                    android:layout_height="6dp" android:layout_marginTop="6dp" android:progressTint="#2861EF" android:progressBackgroundTint="#DFE8FF" android:max="3" />
+            </LinearLayout>
+            <ImageView android:id="@+id/taskChevron" android:layout_width="24dp" android:layout_height="24dp" android:layout_marginStart="12dp"
+                android:src="@drawable/ic_conversation_expand" android:importantForAccessibility="no" />
+        </LinearLayout>
+        <LinearLayout android:id="@+id/taskDetails" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:visibility="gone" />
+    </LinearLayout>
+    <LinearLayout android:id="@+id/voiceStage" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical"
+        android:gravity="center_horizontal" android:paddingTop="6dp" android:paddingBottom="8dp" android:visibility="gone">
+        <FrameLayout android:layout_width="match_parent" android:layout_height="164dp" android:background="@drawable/bg_conversation_aura">
+            <com.danghung.elearning.conversation.ConversationAvatar android:id="@+id/voiceAvatar" android:layout_width="164dp" android:layout_height="164dp"
+                android:layout_gravity="center" android:contentDescription="Bạn luyện giao tiếp AI" />
+        </FrameLayout>
+        <TextView android:id="@+id/voiceStatus" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Chạm mic khi bạn sẵn sàng"
+            android:textSize="12sp" android:textStyle="bold" android:textColor="#087E75" android:paddingHorizontal="14dp" android:paddingVertical="6dp" android:accessibilityLiveRegion="polite" />
+    </LinearLayout>
+    <androidx.swiperefreshlayout.widget.SwipeRefreshLayout android:id="@+id/refreshConversation"
+        android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1">
+    <androidx.core.widget.NestedScrollView android:id="@+id/conversationScroll" android:layout_width="match_parent" android:layout_height="match_parent"
+        android:fillViewport="true" android:clipToPadding="false">
+        <LinearLayout android:id="@+id/conversationContent" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical" android:paddingTop="8dp" android:paddingBottom="12dp" />
+    </androidx.core.widget.NestedScrollView>
+    </androidx.swiperefreshlayout.widget.SwipeRefreshLayout>
+    <LinearLayout android:id="@+id/voiceControls" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical"
+        android:visibility="gone" android:paddingTop="4dp">
+        <com.google.android.material.chip.ChipGroup android:layout_width="match_parent" android:layout_height="wrap_content"
+            app:chipSpacingHorizontal="4dp" app:chipSpacingVertical="0dp" app:singleLine="false" app:singleSelection="false">
+            <com.google.android.material.chip.Chip android:id="@+id/conversationHint" style="@style/ConversationActionChip"
+                android:text="Gợi ý" android:checkable="false" app:chipIcon="@drawable/ic_conversation_hint" />
+            <com.google.android.material.chip.Chip android:id="@+id/conversationSlow" style="@style/ConversationActionChip"
+                android:text="Nói chậm" android:checkable="true" app:chipIcon="@drawable/ic_conversation_slow" />
+            <com.google.android.material.chip.Chip android:id="@+id/conversationCaptions" style="@style/ConversationActionChip"
+                android:text="Phụ đề" android:checkable="true" android:checked="true" app:chipIcon="@drawable/ic_conversation_captions" />
+        </com.google.android.material.chip.ChipGroup>
+        <TextView android:id="@+id/retryTarget" android:layout_width="match_parent" android:layout_height="wrap_content" android:padding="8dp" android:minHeight="48dp"
+            android:gravity="center_vertical" android:textColor="#087E75" android:textSize="12sp" android:visibility="gone" />
+        <LinearLayout android:id="@+id/conversationCompose" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:gravity="center_vertical" android:visibility="gone" android:paddingTop="4dp">
+            <EditText android:id="@+id/conversationText" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:minHeight="48dp"
+                android:maxLines="3" android:maxLength="1500" android:hint="Câu trả lời tiếng Anh" android:textSize="14sp" android:inputType="textCapSentences|textMultiLine"
+                android:padding="12dp" android:background="@drawable/bg_conversation_panel" />
+            <com.google.android.material.button.MaterialButton android:id="@+id/conversationSend" style="@style/Widget.MaterialComponents.Button.TextButton"
+                android:layout_width="64dp" android:layout_height="48dp" android:text="Gửi" android:textAllCaps="false" android:textColor="#2861EF" />
+        </LinearLayout>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="96dp" android:gravity="center_vertical">
+            <FrameLayout android:layout_width="0dp" android:layout_weight="1" android:layout_height="match_parent">
+                <com.google.android.material.button.MaterialButton android:id="@+id/conversationType" style="@style/ConversationIconButton" android:layout_gravity="center"
+                    app:icon="@drawable/ic_conversation_keyboard" app:strokeColor="#DAE2F0" app:strokeWidth="1dp" app:backgroundTint="#FFFFFF" android:contentDescription="Nhập câu bằng bàn phím" />
+            </FrameLayout>
+            <FrameLayout android:layout_width="96dp" android:layout_height="96dp">
+                <View android:layout_width="96dp" android:layout_height="96dp" android:background="@drawable/bg_conversation_mic_halo" />
+                <com.google.android.material.button.MaterialButton android:id="@+id/conversationMic" style="@style/ConversationIconButton"
+                    android:layout_width="76dp" android:layout_height="76dp" android:layout_gravity="center" android:padding="22dp" android:contentDescription="Bắt đầu thu âm"
+                    app:icon="@drawable/ic_conversation_mic" app:iconSize="32dp" app:iconTint="#FFFFFF" app:cornerRadius="38dp" app:backgroundTint="#2861EF" />
+            </FrameLayout>
+            <FrameLayout android:layout_width="0dp" android:layout_weight="1" android:layout_height="match_parent">
+                <com.google.android.material.button.MaterialButton android:id="@+id/conversationEnd" style="@style/ConversationIconButton" android:layout_gravity="center"
+                    app:icon="@drawable/ic_conversation_end" app:iconTint="#E85C64" app:strokeColor="#DAE2F0" app:strokeWidth="1dp" app:backgroundTint="#FFFFFF" android:contentDescription="Kết thúc và nhận xét" />
+            </FrameLayout>
+        </LinearLayout>
+        <TextView android:id="@+id/micCaption" android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center"
+            android:text="Chạm để nói" android:textSize="12sp" android:textColor="#68778E" android:paddingBottom="4dp" />
+    </LinearLayout>
+</LinearLayout>

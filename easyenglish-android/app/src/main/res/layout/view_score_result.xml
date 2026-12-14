@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:background="@drawable/bg_conversation_finish" android:clipToOutline="true"
+    android:overScrollMode="never" android:scrollbars="none">
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:gravity="center_horizontal" android:padding="24dp">
+        <ImageView android:layout_width="56dp" android:layout_height="56dp"
+            android:background="@drawable/bg_score_result_icon" android:padding="16dp"
+            android:src="@drawable/ic_conversation_check" android:importantForAccessibility="no" />
+        <TextView android:id="@+id/tvResultTitle"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="14dp" android:gravity="center"
+            android:textSize="22sp" android:textStyle="bold" android:textColor="#1D293D"
+            android:fontFamily="sans-serif-medium" android:accessibilityHeading="true"
+            tools:text="Kết quả Speaking" />
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="20dp" android:orientation="vertical" android:gravity="center"
+            android:background="@drawable/bg_score_result_band" android:padding="18dp">
+            <TextView android:id="@+id/tvScoreLabel"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:gravity="center" android:textColor="#68778E" android:textSize="13sp"
+                android:text="@string/txt_score_estimated_band" />
+            <TextView android:id="@+id/tvBandScore"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:layout_marginTop="2dp" android:fontFamily="sans-serif-medium"
+                android:textColor="#2861EF" android:textSize="48sp" tools:text="5.0" />
+            <TextView android:id="@+id/tvReviewStatus"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="6dp" android:gravity="center"
+                android:text="@string/txt_score_review_pending" android:textColor="#68778E"
+                android:textSize="13sp" android:lineSpacingExtra="2dp" android:visibility="gone" />
+        </LinearLayout>
+
+        <com.google.android.material.button.MaterialButton android:id="@+id/btnRequestFeedback"
+            android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="52dp"
+            android:layout_marginTop="24dp" android:insetTop="0dp" android:insetBottom="0dp"
+            android:paddingVertical="12dp" android:fontFamily="sans-serif-medium"
+            android:text="@string/txt_request_feedback" android:textAllCaps="false" android:textSize="15sp"
+            android:textColor="#FFFFFF" app:backgroundTint="#2861EF" app:cornerRadius="14dp"
+            app:elevation="0dp" android:visibility="gone" />
+        <com.google.android.material.button.MaterialButton android:id="@+id/btnDone"
+            style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+            android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="50dp"
+            android:layout_marginTop="12dp" android:insetTop="0dp" android:insetBottom="0dp"
+            android:paddingVertical="12dp" android:fontFamily="sans-serif-medium"
+            android:text="@string/txt_done" android:textAllCaps="false" android:textSize="15sp"
+            android:textColor="#FFFFFF" app:backgroundTint="#16A34A"
+            app:strokeWidth="0dp" app:cornerRadius="14dp" app:elevation="0dp" />
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="wrap_content" android:background="@drawable/bg_notebook_detail" android:clipToOutline="true" android:theme="@style/NotebookTypography">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="24dp">
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Xóa mục này?"
+            android:textSize="22sp" android:textStyle="bold" android:textColor="#1D293D" android:accessibilityHeading="true" />
+        <TextView android:id="@+id/deleteItemTitle" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="16dp" android:padding="14dp" android:textColor="#C43D46" android:textSize="16sp" android:textStyle="bold"
+            android:background="@drawable/bg_notebook_segments" android:backgroundTint="#FFF1F1" />
+        <TextView android:id="@+id/deleteItemMessage" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="16dp" android:textSize="14sp" android:textColor="#68778E" android:lineSpacingExtra="4dp" />
+        <com.google.android.material.button.MaterialButton android:id="@+id/confirmNotebookDelete"
+            android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="50dp" android:layout_marginTop="24dp"
+            android:text="Xóa" android:textSize="15sp" android:textAllCaps="false" android:letterSpacing="0" android:textColor="#FFFFFF"
+            app:backgroundTint="#D54545" app:cornerRadius="14dp" app:elevation="0dp" android:stateListAnimator="@null" android:insetTop="0dp" android:insetBottom="0dp" />
+        <com.google.android.material.button.MaterialButton android:id="@+id/cancelNotebookDelete"
+            android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="48dp" android:layout_marginTop="10dp"
+            android:text="Giữ lại" android:textSize="15sp" android:textAllCaps="false" android:letterSpacing="0" android:textColor="#516178"
+            app:backgroundTint="#F1F4F9" app:cornerRadius="14dp" app:elevation="0dp" android:stateListAnimator="@null" android:insetTop="0dp" android:insetBottom="0dp" />
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>
